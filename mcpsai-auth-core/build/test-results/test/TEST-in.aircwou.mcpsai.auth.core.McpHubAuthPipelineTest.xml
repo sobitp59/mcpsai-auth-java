@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-03-27T09:44:47" hostname="WOXSEN-PC" time="1.227">
+  <properties/>
+  <testcase name="happyPath()" classname="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" time="1.194"/>
+  <testcase name="autoProvisionCreatesUser()" classname="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" time="0.014"/>
+  <testcase name="roleMappingApplied()" classname="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" time="0.002"/>
+  <testcase name="userNotFoundThrows403()" classname="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" time="0.003"/>
+  <testcase name="unexpectedExceptionWrappedAs500()" classname="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" time="0.008"/>
+  <testcase name="tokenValidationFailurePropagates()" classname="in.aircwou.mcpsai.auth.core.McpHubAuthPipelineTest" time="0.002"/>
+  <system-out><![CDATA[15:14:49.019 [Test worker] INFO in.aircwou.mcpsai.auth.core.McpHubAuthPipeline -- Auto-provisioning user: email=alice@example.com
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

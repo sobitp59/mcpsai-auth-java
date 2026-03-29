@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-03-27T09:44:47" hostname="WOXSEN-PC" time="0.241">
+  <properties/>
+  <testcase name="emptyPlatformRolesWhenRealmAccessAbsent()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.18"/>
+  <testcase name="expiredTokenThrows401()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.018"/>
+  <testcase name="missingEmailThrows401()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.008"/>
+  <testcase name="validTokenSucceeds()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.011"/>
+  <testcase name="wrongAudienceThrows401()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.005"/>
+  <testcase name="garbageTokenThrows401()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.001"/>
+  <testcase name="tenantIdFallsBackToRealmFromIssuer()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.002"/>
+  <testcase name="wrongIssuerThrows401()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.004"/>
+  <testcase name="publicMessageNeverLeaksInternals()" classname="in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidatorTest" time="0.007"/>
+  <system-out><![CDATA[15:14:47.637 [Test worker] DEBUG in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidator -- JWT missing typ header. RFC 9068 recommends at+jwt for access tokens.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

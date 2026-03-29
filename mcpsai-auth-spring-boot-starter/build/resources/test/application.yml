@@ -1,0 +1,6 @@
+mcpsai:
+  auth:
+    jwks-url: ${test.jwks.url:http://localhost:9999/jwks}
+    issuer: ${test.issuer:http://localhost:9999/realms/mcp-hub}
+    audience: ""
+    client-id: mcp-hub-mcp-server

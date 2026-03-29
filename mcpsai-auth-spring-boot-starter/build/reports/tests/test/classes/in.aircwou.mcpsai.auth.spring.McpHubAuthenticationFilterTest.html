@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - McpHubAuthenticationFilterTest</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>McpHubAuthenticationFilterTest</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/in.aircwou.mcpsai.auth.spring.html">in.aircwou.mcpsai.auth.spring</a> &gt; McpHubAuthenticationFilterTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">6</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">1.389s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">errorBodiesAreGenericNoInternals()</td>
+<td class="success">0.014s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">expiredTokenReturns401()</td>
+<td class="success">0.008s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">invalidTokenReturns401()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">noBearerTokenFallsThrough()</td>
+<td class="success">0.007s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">validBearerTokenReturns200()</td>
+<td class="success">1.349s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">validTokenUnknownUserReturns403()</td>
+<td class="success">0.008s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-03-27T15:14:57.316+05:30  INFO 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilterTest : Starting McpHubAuthenticationFilterTest using Java 17.0.12 with PID 9960 (started by Sobit Prasad in D:\sobit\research\mcp\mcphub\antmtmcp\antmtmcp\packages\mcpsai-auth-java\mcpsai-auth-spring-boot-starter)
+2026-03-27T15:14:57.316+05:30  INFO 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilterTest : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-03-27T15:14:58.844+05:30  WARN 9960 --- [    Test worker] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6b969a86-28d0-4fdd-8265-3daa07c3225b
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-27T15:14:58.879+05:30  INFO 9960 --- [    Test worker] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-03-27T15:14:59.171+05:30  INFO 9960 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-03-27T15:14:59.172+05:30  INFO 9960 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-03-27T15:14:59.174+05:30  INFO 9960 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-03-27T15:14:59.217+05:30  INFO 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilterTest : Started McpHubAuthenticationFilterTest in 2.239 seconds (process running for 4.65)
+2026-03-27T15:15:00.606+05:30  WARN 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilter     : MCP Hub user not found: email=unknown@example.com, tenantId=test-tenant
+2026-03-27T15:15:00.616+05:30  WARN 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilter     : MCP Hub token validation failed: Token expired at 2026-03-27T09:44:00Z
+2026-03-27T15:15:00.625+05:30  WARN 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilter     : MCP Hub token validation failed: Failed to parse JWT: Invalid JWS header: Invalid JSON object
+2026-03-27T15:15:00.641+05:30  WARN 9960 --- [    Test worker] i.a.m.a.s.McpHubAuthenticationFilter     : MCP Hub token validation failed: Failed to parse JWT: Invalid JWS header: Invalid JSON object
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.12</a> at 27-Mar-2026, 3:15:00 pm</p>
+</div>
+</div>
+</body>
+</html>

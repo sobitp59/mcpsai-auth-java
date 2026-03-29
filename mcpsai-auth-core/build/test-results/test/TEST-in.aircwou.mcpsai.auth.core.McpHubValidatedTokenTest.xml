@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-03-27T09:44:49" hostname="WOXSEN-PC" time="0.025">
+  <properties/>
+  <testcase name="isExpiredReturnsTrueForPastExpiry()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.002"/>
+  <testcase name="hasRoleChecksRoleInBothLists()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.0"/>
+  <testcase name="buildsImmutableToken()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.001"/>
+  <testcase name="defaultsForOptionalFields()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.001"/>
+  <testcase name="equalsAndHashCode()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.0"/>
+  <testcase name="toStringNeverIncludesRawToken()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.01"/>
+  <testcase name="isExpiredReturnsFalseForFutureExpiry()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.004"/>
+  <testcase name="collectionsAreUnmodifiable()" classname="in.aircwou.mcpsai.auth.core.McpHubValidatedTokenTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

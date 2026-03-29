@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.aircwou.mcpsai.auth.spring.McpHubAuthAutoConfigurationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-03-27T09:44:55" hostname="WOXSEN-PC" time="0.71">
+  <properties/>
+  <testcase name="roleMappingsBindFromProperties()" classname="in.aircwou.mcpsai.auth.spring.McpHubAuthAutoConfigurationTest" time="0.636"/>
+  <testcase name="createsBeansWhenUserResolverAndPropsPresent()" classname="in.aircwou.mcpsai.auth.spring.McpHubAuthAutoConfigurationTest" time="0.044"/>
+  <testcase name="disabledWhenPropertyFalse()" classname="in.aircwou.mcpsai.auth.spring.McpHubAuthAutoConfigurationTest" time="0.005"/>
+  <testcase name="doesNotCreateFilterWhenUserResolverMissing()" classname="in.aircwou.mcpsai.auth.spring.McpHubAuthAutoConfigurationTest" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

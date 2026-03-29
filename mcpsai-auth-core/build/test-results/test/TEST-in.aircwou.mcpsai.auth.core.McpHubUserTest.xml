@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="in.aircwou.mcpsai.auth.core.McpHubUserTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-03-27T09:44:49" hostname="WOXSEN-PC" time="0.019">
+  <properties/>
+  <testcase name="ofWithIdAndEmail()" classname="in.aircwou.mcpsai.auth.core.McpHubUserTest" time="0.01"/>
+  <testcase name="ofWithAttributes()" classname="in.aircwou.mcpsai.auth.core.McpHubUserTest" time="0.003"/>
+  <testcase name="toStringContainsIdAndEmail()" classname="in.aircwou.mcpsai.auth.core.McpHubUserTest" time="0.001"/>
+  <testcase name="equalsAndHashCode()" classname="in.aircwou.mcpsai.auth.core.McpHubUserTest" time="0.0"/>
+  <testcase name="attributesAreUnmodifiable()" classname="in.aircwou.mcpsai.auth.core.McpHubUserTest" time="0.001"/>
+  <testcase name="attributesAreDefensivelyCopied()" classname="in.aircwou.mcpsai.auth.core.McpHubUserTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

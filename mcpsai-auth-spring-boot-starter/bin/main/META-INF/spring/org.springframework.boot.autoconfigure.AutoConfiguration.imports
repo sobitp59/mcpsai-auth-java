@@ -1,0 +1,3 @@
+in.aircwou.mcpsai.auth.spring.McpHubAuthAutoConfiguration
+in.aircwou.mcpsai.auth.spring.McpHubSecurityAutoConfiguration
+in.aircwou.mcpsai.auth.spring.McpHubObservabilityAutoConfiguration

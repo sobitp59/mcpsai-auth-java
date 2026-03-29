@@ -1,0 +1,78 @@
+{
+  "groups": [
+    {
+      "name": "mcpsai.auth",
+      "type": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "mcpsai.auth.audience",
+      "type": "java.lang.String",
+      "description": "Expected JWT audience. Empty string or null disables audience validation.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.auto-provision",
+      "type": "java.lang.Boolean",
+      "description": "Whether to auto-provision users not found in the local database.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.client-id",
+      "type": "java.lang.String",
+      "description": "Keycloak client ID for resource_access role extraction.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.clock-skew",
+      "type": "java.lang.Long",
+      "description": "Clock skew tolerance in seconds.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Enable\/disable the MCP Hub auth filter. Default: true.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.filter-order",
+      "type": "java.lang.Integer",
+      "description": "Filter order in the security chain. Negative values run before Spring Security defaults.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.issuer",
+      "type": "java.lang.String",
+      "description": "Expected JWT issuer (exact string match). Required.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.jwks-cache-ttl",
+      "type": "java.lang.Long",
+      "description": "JWKS cache TTL in seconds.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.jwks-url",
+      "type": "java.lang.String",
+      "description": "Keycloak JWKS endpoint URL. Required.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.role-mappings",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "description": "Keycloak role name to local role name mappings.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    },
+    {
+      "name": "mcpsai.auth.tenant-id-claim",
+      "type": "java.lang.String",
+      "description": "Claim name for tenant ID extraction.",
+      "sourceType": "in.aircwou.mcpsai.auth.spring.McpHubAuthProperties"
+    }
+  ],
+  "hints": []
+}

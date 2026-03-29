@@ -1,0 +1,2 @@
+£15:14:47.637 [Test worker] DEBUG in.aircwou.mcpsai.auth.core.DefaultMcpHubTokenValidator -- JWT missing typ header. RFC 9068 recommends at+jwt for access tokens.
+ƒ15:14:49.019 [Test worker] INFO in.aircwou.mcpsai.auth.core.McpHubAuthPipeline -- Auto-provisioning user: email=alice@example.com
